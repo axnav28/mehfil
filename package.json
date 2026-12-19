@@ -1,0 +1,16 @@
+{
+  "name": "mehfil",
+  "version": "1.0.0",
+  "description": "Seating charts for Indian winter weddings: constraint solver, minimal-change re-planning, guest QR seat finder.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node src/solver.test.js",
+    "start": "npx --yes serve dist"
+  },
+  "dependencies": {
+    "qrcode-generator": "1.4.4"
+  },
+  "engines": { "node": ">=18" }
+}
