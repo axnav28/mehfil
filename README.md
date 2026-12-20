@@ -44,6 +44,6 @@ Push this repo and connect it in **AWS Amplify → Create new app → GitHub**. 
 ## Credits
 qrcode-generator by Kazuhiko Arase (MIT) · three.js (MIT) · fonts Fraunces, Inter, Space Grotesk, JetBrains Mono, Caveat (SIL OFL, Google Fonts) · visual style inspired by seatplan.io; all code, copy and illustrations are original. Sample guests are fictional.
 
-**AI coding tools used:** _fill in before submitting (e.g. Claude, Codex)_.
+**AI coding tools used:** Claude
 
 MIT licence.
